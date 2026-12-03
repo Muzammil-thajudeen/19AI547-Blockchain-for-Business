@@ -1,4 +1,6 @@
 # Experiment 6: Blockchain-Based Passwordless Authentication (Using Public-Private Key Cryptography)
+## Name: Mohamed Muzammil
+## Reg No: 212225100027
 # Aim:
 To implement a secure passwordless authentication system using public-private key cryptography on Ethereum. This prevents phishing and password leaks.
 
@@ -58,8 +60,7 @@ contract PasswordlessAuthDemo {
         emit ChallengeGenerated(latestChallenge);
         return latestChallenge;
     }
-
-    // Step 3: "Sign" the challenge (fake signing)
+ // Step 3: "Sign" the challenge (fake signing)
     function generateSignature() public returns (bytes32 hash, uint8 v, bytes32 r, bytes32 s) {
         require(users[msg.sender].registered, "User not registered");
         
@@ -113,4 +114,11 @@ Uses Ethereum's built-in cryptographic functions.
 
 Inspired by Web3 login solutions like MetaMask authentication.
 
+# Output:
+<img width="1920" height="1200" alt="Screenshot 2026-08-27 144318" src="https://github.com/user-attachments/assets/9f54d887-f187-4ebd-86d9-bdf28687f958" />
+
+
+
 # RESULT: 
+
+Hence we implemented code for Blockchain-Based Passwordless Authentication (Using Public-Private Key Cryptography)
